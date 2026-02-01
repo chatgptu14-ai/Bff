@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Naitik</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: #f6e6ff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 30px 25px;
+  width: 300px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: #7b2cbf;
+}
+
+p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #b5179e;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music">
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9f7a6c41d1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+  <h2>For You 💗</h2>
+
+  <p>
+    Happy birthday to my favourite boy 💗<br><br>
+    <strong>Naitik</strong> ✨<br><br>
+    May this year all your dreams come true 🌸<br><br>
+    Live long 💫<br>
+    Enjoy your day 🎂
+  </p>
+
+  <button onclick="playMusic()">🎶 Play Birthday Song</button>
+</div>
+
+<script>
+function playMusic() {
+  document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
